@@ -1,32 +1,37 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.session
+*.session-*
+
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.egg-info/
-dist/
-build/
-
-# Virtual Environment
-venv/
 .venv/
-
-# Caches
+venv/
+*.egg-info/
+build/
+dist/
 .mypy_cache/
 .ruff_cache/
-
-# Environment variables
-.env
-.env.local
-
-# Online lesson links (optional, see links.example.json)
-links.json
-
-# IDE
-.vscode/
-.idea/
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Logs
 *.log
 
-# OS
+# Editors and local files
 .DS_Store
+.idea/
+.vscode/
+.claude/
+.playwright-mcp/
+SERVER.md
+SERVERS.md
+
+# Project
+links.json
